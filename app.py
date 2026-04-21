@@ -82,7 +82,7 @@ if preessed:
         with st.container(border = True):
             st.subheader(f"Quiz ({selected_option} Difficulty)")
             
-            #gemini response wiil be here
+            #gemini response will be here
             with st.spinner("AI is generatign your quizess"):
-                quizzes = quiz_generator(pil_images, f)
+                quizzes = quiz_generator(pil_images, selected_option)
                 st.markdown(quizzes)
